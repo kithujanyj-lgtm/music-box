@@ -1,0 +1,111 @@
+
+body {
+    background-image: url("backgroundtwo.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    position: relative;
+    min-height: 100vh;
+}
+
+h1 {
+    color: #650505;
+    font-family: cursive;
+    text-align: center;
+    font-size: 50px;
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+/* buttons */
+button {
+    background-color: #650505;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 8px;
+    font-family: tahoma;
+}
+
+/* song boxes */
+#songs {
+    position: relative;
+    width: 90%;
+    height: 600px;
+    margin: 30px auto;
+    border: 2px dashed rgba(101, 5, 5, 0.25);
+    border-radius: 15px;
+}
+
+.song {
+    position: absolute;
+    width: 150px;
+    cursor: pointer;
+    transition: transform 0.3s;
+}
+
+.song:hover {
+    transform: translateY(-8px) rotate(4deg);
+}
+
+/* placement hint */
+#hint {
+    color: #650505;
+    font-family: poppins;
+}
+
+dialog {
+    color: #650505;
+    background-color: rgb(255, 255, 255);
+    border: 2px solid rgb(168, 0, 0);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+    font-family: cursive;
+}
+
+dialog::backdrop {
+    background: rgba(174, 89, 89, 0.5);
+}
+
+dialog h2 {
+    text-align: center;
+}
+
+dialog label {
+    display: block;
+}
+
+#box-options {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+#box-options img {
+    width: 80px;
+    cursor: pointer;
+}
+
+#box-options input {
+    display: none;
+}
+
+#box-options input:checked + img {
+    outline: 3px solid #650505;
+    border-radius: 8px;
+}
+
+#canvas {
+    width: 100%;
+    max-width: 800px;
+    height: auto;
+    background-color: #160d2b;
+    border-radius: 10px;
+}
+
+#audio {
+    width: 100%;
+    margin-top: 15px;
+}
+
+.note {
+    font-size: 13px;
+}

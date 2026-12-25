@@ -1,0 +1,81 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The box</title>
+    <link rel="stylesheet" href="styleTwo.css">
+</head>
+<body>
+    <center>
+        <h1>You are the box</h1>
+        <p id="count">Songs in the box: 0</p>
+
+        <button id="add-song">Add Song</button>
+        <button id="remove-song">Remove Song</button>
+
+        <p id="hint">Click Add Song to place a box!</p>
+
+        <div id="songs"></div>
+    </center>
+
+    <dialog id="writeBoxDialog">
+        <form id="form">
+            <h2>Write a song</h2>
+             <p>Pick a box:</p>
+
+            <div id="box-options">
+                <label>
+                    <input type="radio" name="box" value="box1.png" checked><img src="box1.png" alt="box 1">
+                </label>
+
+                <label>
+                    <input type="radio" name="box" value="box2.png"> <img src="box2.png" alt="box 2">
+                </label>
+                <label>
+                    <input type="radio" name="box" value="box3.png"><img src="box3.png" alt="box 3">
+                </label>
+            </div>
+
+            <label for="nameInput">Song Name</label>
+            <input id="nameInput" type="text" maxlength="30" required>
+            <label for="messageInput">Your message</label>
+            <textarea id="messageInput" rows="4" maxlength="200" required></textarea>
+            <label for="file">Choose your music</label>
+            <input type="file" id="file" accept="audio/*" required>
+            <p class="note">Everyone who visits this page can read your message.</p>
+            <button type="submit">Box in Box</button>
+            <button type="button" id="formCancel" class="outline">Cancel</button>
+
+        </form>
+    </dialog>
+
+    <!-- read song popup -->
+    <dialog id="readBox">
+        <img id="readPicture" alt="" width="80">
+        <p id="readMessage"></p>
+        <p id="readName" class="note"></p>
+        <button type="button" id="closeButton" class="outline">Close</button>
+    </dialog>
+
+    <!-- music visualizer popup -->
+    <dialog id="visualizerBox">
+        <h2 id="songTitle"></h2>
+
+        <canvas id="canvas" width="800" height="300"></canvas>
+
+        <br>
+        <audio id="audio" controls></audio>
+        <br>
+
+        <button type="button" id="closeVisualizer">Close</button>
+    </dialog>
+
+    <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-database-compat.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
+
+
