@@ -1,4 +1,4 @@
-# music-box
+## music-box
 a place to store music
 ## how does it work?
 click the box 
